@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-slate-200;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply min-h-screen bg-zinc-50 font-body text-slate-900 antialiased;
+    background-image:
+      radial-gradient(circle at top left, rgba(247, 91, 34, 0.12), transparent 28%),
+      radial-gradient(circle at top right, rgba(251, 146, 60, 0.15), transparent 24%),
+      linear-gradient(to bottom, #fffaf7 0%, #f8fafc 45%, #f8fafc 100%);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-brand-900;
+  }
+}
+
+@layer components {
+  .app-shell {
+    @apply mx-auto min-h-screen max-w-6xl px-4 pb-24 pt-4 sm:px-6 lg:px-8;
+  }
+
+  .card-surface {
+    @apply rounded-[28px] border border-white/80 bg-white/90 shadow-soft backdrop-blur;
+  }
+}
